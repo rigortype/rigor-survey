@@ -1,6 +1,6 @@
 # Submodule pins. Update the gitlink and this row in the same commit.
 ---
-generated: '2026-11-18'
+generated: '2026-12-13'
 targets:
 - name: Algorithms-and-Data-Structures-in-Ruby
   path: Algorithms-and-Data-Structures-in-Ruby
@@ -52,6 +52,11 @@ targets:
   url: https://github.com/dependabot/dependabot-core.git
   revision: 5d4023c0bf1564e8f2b34a83e3d4dc7b03b95244
   branch: main
+- name: down
+  path: down
+  url: https://github.com/janko/down.git
+  revision: ee4099d0ef8988ab42861a170a4d30dd49633713
+  branch: master
 - name: erubi
   path: erubi
   url: https://github.com/jeremyevans/erubi.git
@@ -86,6 +91,11 @@ targets:
   path: hexlet-basics
   url: https://github.com/hexlet-basics/hexlet-basics.git
   revision: e8972c180266626b224b08a525de2c811faa95d3
+  branch: main
+- name: http
+  path: http
+  url: https://github.com/httprb/http.git
+  revision: 18113c59568703329183a7f0f102bed94097f13b
   branch: main
 - name: jbuilder
   path: jbuilder
