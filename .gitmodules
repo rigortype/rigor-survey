@@ -237,3 +237,13 @@
 	url = https://github.com/lsegal/yard.git
 	ignore = untracked
 	branch = main
+[submodule "down"]
+	path = down
+	url = https://github.com/janko/down.git
+	branch = master
+	ignore = untracked
+[submodule "http"]
+	path = http
+	url = https://github.com/httprb/http.git
+	branch = main
+	ignore = untracked

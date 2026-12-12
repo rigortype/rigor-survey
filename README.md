@@ -43,7 +43,10 @@ not be shared by two agents at once.
 ## Adding a target
 
 ```sh
-git submodule add --filter=blob:none <upstream-url> <name>
+git clone --filter=blob:none -b <branch> <upstream-url> <name>
+git submodule add -b <branch> <upstream-url> <name>   # takes no --filter itself
+git submodule absorbgitdirs <name>
+git config -f .gitmodules submodule.<name>.ignore untracked
 # record the pin in corpus.yml
 # add overlays/<name>/.rigor.dist.yml (and baseline / sig as needed)
 ```

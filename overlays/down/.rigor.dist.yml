@@ -1,0 +1,10 @@
+# .rigor.dist.yml — survey target added 2026-12-13.
+target_ruby: "3.3"
+paths:
+  - lib
+test_paths:
+  - test
+exclude:
+  - "vendor/**"
+  - "tmp/**"
+baseline: .rigor-baseline.yml
